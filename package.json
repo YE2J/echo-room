@@ -1,7 +1,7 @@
 {
   "name": "echo-room",
   "version": "0.5.0",
-  "description": "企业内部匿名意见收集与举报聊天室：实名准入、发言匿名、Shamir 门限可溯源",
+  "description": "自托管的匿名反馈系统：默认不可追溯，必要时多方授权才可追溯（实名准入 · 密文落库 · Shamir 门限）",
   "license": "MIT",
   "repository": {
     "type": "git",
